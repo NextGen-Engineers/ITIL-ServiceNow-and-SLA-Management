@@ -44,3 +44,25 @@ It provides guidelines for processes such as:
   7. If the deadline is missed, the SLA becomes breached.
   8. The incident is resolved and the SLA performance is recorded.
 
+  # Example of ServiceNow ticket creation and documentation
+  <img width="866" height="445" alt="image" src="https://github.com/user-attachments/assets/e04488e3-a315-4563-92c1-8d5215c9748c" />
+
+  ## ServiceNow incident ticket created
+
+  <img width="600" height="857" alt="image" src="https://github.com/user-attachments/assets/fd38faba-b26e-4485-8406-19ff6b302bfd" />
+
+  ## Next - Incident investigation and escalation
+  1. Determine how many users, departments and applications are affected.
+  2. Collect diagnostic information: Error messages, software versions, logs and recent changes.
+  3. Formulate possible causes: Network, licensing service, firewall or configuration.
+  4. Perform diagnostic checks and record the results.
+  5. Restore the service or involve the responsible technical team.
+  6. Verify and document: Confirm service restoration with affected users.
+
+  ## The diagnostic results
+
+  <img width="720" height="440" alt="image" src="https://github.com/user-attachments/assets/e8091131-e8df-49e5-ba2a-e95e4b114e63" />
+
+
+
+
