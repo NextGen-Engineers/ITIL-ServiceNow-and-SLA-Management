@@ -63,6 +63,12 @@ It provides guidelines for processes such as:
 
   <img width="720" height="440" alt="image" src="https://github.com/user-attachments/assets/e8091131-e8df-49e5-ba2a-e95e4b114e63" />
 
-
+  
+ ## Important technical commands
+ Three PowerShell commands use on Windows:
+ 
+ <img width="602" height="715" alt="image" src="https://github.com/user-attachments/assets/e49b905f-caf3-49c3-9944-c60566df001f" />
+ 
+Here, LICENSE-SERVER is a placeholder, and 1055 is a commonly used ANSYS FlexNet licensing port. The actual server name and configured ports must be verified.
 
 
